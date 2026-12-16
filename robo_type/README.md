@@ -1,0 +1,1 @@
+This is a typing game that I generated using Claude Code. I love competitive typing and wanted to play a game that plays my favorite music each time I type a word correct.
