@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Robo Type</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Robo Type</h1>
+        <p>Type fast like 10fastfingers, with a note on every correct word.</p>
+      </header>
+
+      <section class="controls">
+        <div class="control">
+          <label for="timerSelect">Timer</label>
+          <select id="timerSelect">
+            <option value="30">30s</option>
+            <option value="60" selected>60s</option>
+            <option value="120">120s</option>
+          </select>
+        </div>
+        <div class="control">
+          <label for="songSelect">Song</label>
+          <select id="songSelect"></select>
+        </div>
+        <button id="retryBtn" class="secondary">Retry</button>
+      </section>
+
+      <section class="song-info">
+        <span id="songName"></span>
+        <a id="songLink" href="#" target="_blank" rel="noreferrer">Open link</a>
+      </section>
+
+      <section class="stats">
+        <div><span class="label">Time</span><span id="timeLeft">60</span></div>
+        <div><span class="label">WPM</span><span id="wpm">0</span></div>
+        <div><span class="label">Accuracy</span><span id="accuracy">100%</span></div>
+        <div><span class="label">Correct</span><span id="correctCount">0</span></div>
+      </section>
+
+      <section id="words" class="words"></section>
+
+      <section class="input-area">
+        <input
+          id="wordInput"
+          type="text"
+          placeholder="Start typing..."
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </section>
+
+      <audio id="audioPlayer" preload="auto"></audio>
+
+      <section id="resultsOverlay" class="results-overlay hidden">
+        <div class="results-card">
+          <h2>Time's up!</h2>
+          <div class="results-grid">
+            <div>
+              <span class="label">WPM</span>
+              <span id="finalWpm">0</span>
+            </div>
+            <div>
+              <span class="label">Accuracy</span>
+              <span id="finalAccuracy">100%</span>
+            </div>
+            <div>
+              <span class="label">Correct</span>
+              <span id="finalCorrect">0</span>
+            </div>
+            <div>
+              <span class="label">Typed</span>
+              <span id="finalTyped">0</span>
+            </div>
+          </div>
+          <button id="closeResults" class="primary">Close</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>
+          Tip: switch songs any time; the note sequence follows the song's
+          rhythm pattern.
+        </p>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
